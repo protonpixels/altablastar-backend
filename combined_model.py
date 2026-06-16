@@ -1,8 +1,6 @@
 import numpy as np
 import pandas as pd
 import joblib
-from datetime import datetime
-from sklearn.preprocessing import LabelEncoder
 
 
 class CombinedScoutModel:
